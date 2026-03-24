@@ -1,0 +1,211 @@
+{
+  "metadata": {
+    "source": "live_github_docs",
+    "fetched_utc": "2026-03-24T22:28:11.648584+00:00",
+    "docs_url": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/provisioned-throughput-onboarding",
+    "github_raw_url": "https://raw.githubusercontent.com/MicrosoftDocs/azure-ai-docs/main/articles/foundry/openai/how-to/provisioned-throughput-onboarding.md",
+    "model_count": 20
+  },
+  "models": [
+    {
+      "model": "gpt-5.3-codex",
+      "category": "latest_azure_openai_models",
+      "input_tpm_per_ptu": 3400,
+      "global_datazone_min_ptu": 15,
+      "global_datazone_scale_increment": 5,
+      "regional_min_ptu": 50,
+      "regional_scale_increment": 50,
+      "latency_target": "99% > 50 Tokens Per Second\\*"
+    },
+    {
+      "model": "gpt-5.2",
+      "category": "latest_azure_openai_models",
+      "input_tpm_per_ptu": 3400,
+      "global_datazone_min_ptu": 15,
+      "global_datazone_scale_increment": 5,
+      "regional_min_ptu": 50,
+      "regional_scale_increment": 50,
+      "latency_target": "99% > 50 Tokens Per Second\\*"
+    },
+    {
+      "model": "gpt-5.2-codex",
+      "category": "latest_azure_openai_models",
+      "input_tpm_per_ptu": 3400,
+      "global_datazone_min_ptu": 15,
+      "global_datazone_scale_increment": 5,
+      "regional_min_ptu": 50,
+      "regional_scale_increment": 50,
+      "latency_target": "99% > 50 Tokens Per Second\\*"
+    },
+    {
+      "model": "gpt-5.1",
+      "category": "latest_azure_openai_models",
+      "input_tpm_per_ptu": 4750,
+      "global_datazone_min_ptu": 15,
+      "global_datazone_scale_increment": 5,
+      "regional_min_ptu": 50,
+      "regional_scale_increment": 50,
+      "latency_target": "99% > 50 Tokens Per Second\\*"
+    },
+    {
+      "model": "gpt-5.1-codex",
+      "category": "latest_azure_openai_models",
+      "input_tpm_per_ptu": 4750,
+      "global_datazone_min_ptu": 15,
+      "global_datazone_scale_increment": 5,
+      "regional_min_ptu": 50,
+      "regional_scale_increment": 50,
+      "latency_target": "99% > 50 Tokens Per Second\\*"
+    },
+    {
+      "model": "gpt-5",
+      "category": "latest_azure_openai_models",
+      "input_tpm_per_ptu": 4750,
+      "global_datazone_min_ptu": 15,
+      "global_datazone_scale_increment": 5,
+      "regional_min_ptu": 50,
+      "regional_scale_increment": 50,
+      "latency_target": "99% > 50 Tokens Per Second\\*"
+    },
+    {
+      "model": "gpt-5-mini",
+      "category": "latest_azure_openai_models",
+      "input_tpm_per_ptu": 23750,
+      "global_datazone_min_ptu": 15,
+      "global_datazone_scale_increment": 5,
+      "regional_min_ptu": 25,
+      "regional_scale_increment": 25,
+      "latency_target": "99% > 80 Tokens Per Second\\*"
+    },
+    {
+      "model": "gpt-4.1",
+      "category": "latest_azure_openai_models",
+      "input_tpm_per_ptu": 3000,
+      "global_datazone_min_ptu": 15,
+      "global_datazone_scale_increment": 5,
+      "regional_min_ptu": 50,
+      "regional_scale_increment": 50,
+      "latency_target": "99% > 80 Tokens Per Second\\*"
+    },
+    {
+      "model": "gpt-4.1-mini",
+      "category": "latest_azure_openai_models",
+      "input_tpm_per_ptu": 14900,
+      "global_datazone_min_ptu": 15,
+      "global_datazone_scale_increment": 5,
+      "regional_min_ptu": 25,
+      "regional_scale_increment": 25,
+      "latency_target": "99% > 90 Tokens Per Second\\*"
+    },
+    {
+      "model": "gpt-4.1-nano",
+      "category": "latest_azure_openai_models",
+      "input_tpm_per_ptu": 59400,
+      "global_datazone_min_ptu": 15,
+      "global_datazone_scale_increment": 5,
+      "regional_min_ptu": 25,
+      "regional_scale_increment": 25,
+      "latency_target": "99% > 100 Tokens Per Second\\*"
+    },
+    {
+      "model": "o3",
+      "category": "latest_azure_openai_models",
+      "input_tpm_per_ptu": 3000,
+      "global_datazone_min_ptu": 15,
+      "global_datazone_scale_increment": 5,
+      "regional_min_ptu": 50,
+      "regional_scale_increment": 50,
+      "latency_target": "99% > 80 Tokens Per Second\\*"
+    },
+    {
+      "model": "o4-mini",
+      "category": "latest_azure_openai_models",
+      "input_tpm_per_ptu": 5400,
+      "global_datazone_min_ptu": 15,
+      "global_datazone_scale_increment": 5,
+      "regional_min_ptu": 25,
+      "regional_scale_increment": 25,
+      "latency_target": "99% > 90 Tokens Per Second\\*"
+    },
+    {
+      "model": "gpt-4o",
+      "category": "previous_azure_openai_models",
+      "input_tpm_per_ptu": 2500,
+      "global_datazone_min_ptu": 15,
+      "global_datazone_scale_increment": 5,
+      "regional_min_ptu": 50,
+      "regional_scale_increment": 50,
+      "latency_target": "99% > 25 Tokens Per Second\\*"
+    },
+    {
+      "model": "gpt-4o-mini",
+      "category": "previous_azure_openai_models",
+      "input_tpm_per_ptu": 37000,
+      "global_datazone_min_ptu": 15,
+      "global_datazone_scale_increment": 5,
+      "regional_min_ptu": 25,
+      "regional_scale_increment": 25,
+      "latency_target": "99% > 33 Tokens Per Second\\*"
+    },
+    {
+      "model": "o3-mini",
+      "category": "previous_azure_openai_models",
+      "input_tpm_per_ptu": 2500,
+      "global_datazone_min_ptu": 15,
+      "global_datazone_scale_increment": 5,
+      "regional_min_ptu": 25,
+      "regional_scale_increment": 25,
+      "latency_target": "99% > 66 Tokens Per Second\\*"
+    },
+    {
+      "model": "o1",
+      "category": "previous_azure_openai_models",
+      "input_tpm_per_ptu": 230,
+      "global_datazone_min_ptu": 15,
+      "global_datazone_scale_increment": 5,
+      "regional_min_ptu": 25,
+      "regional_scale_increment": 50,
+      "latency_target": "99% > 25 Tokens Per Second\\*"
+    },
+    {
+      "model": "Llama-3.3-70B-Instruct",
+      "category": "direct_from_azure_models",
+      "input_tpm_per_ptu": 8450,
+      "global_datazone_min_ptu": 100,
+      "global_datazone_scale_increment": 100,
+      "regional_min_ptu": null,
+      "regional_scale_increment": null,
+      "latency_target": "99% > 50 Tokens Per Second\\*"
+    },
+    {
+      "model": "DeepSeek-R1",
+      "category": "direct_from_azure_models",
+      "input_tpm_per_ptu": 4000,
+      "global_datazone_min_ptu": 100,
+      "global_datazone_scale_increment": 100,
+      "regional_min_ptu": null,
+      "regional_scale_increment": null,
+      "latency_target": "99% > 50 Tokens Per Second\\*"
+    },
+    {
+      "model": "DeepSeek-V3-0324",
+      "category": "direct_from_azure_models",
+      "input_tpm_per_ptu": 4000,
+      "global_datazone_min_ptu": 100,
+      "global_datazone_scale_increment": 100,
+      "regional_min_ptu": null,
+      "regional_scale_increment": null,
+      "latency_target": "99% > 50 Tokens Per Second\\*"
+    },
+    {
+      "model": "DeepSeek-R1-0528",
+      "category": "direct_from_azure_models",
+      "input_tpm_per_ptu": 4000,
+      "global_datazone_min_ptu": 100,
+      "global_datazone_scale_increment": 100,
+      "regional_min_ptu": null,
+      "regional_scale_increment": null,
+      "latency_target": "99% > 50 Tokens Per Second\\*"
+    }
+  ]
+}

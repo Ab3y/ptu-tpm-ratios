@@ -1,0 +1,21 @@
+model,category,input_tpm_per_ptu,global_datazone_min_ptu,global_datazone_scale_increment,regional_min_ptu,regional_scale_increment,latency_target
+gpt-5.3-codex,latest_azure_openai_models,3400,15,5,50,50,99% > 50 Tokens Per Second\*
+gpt-5.2,latest_azure_openai_models,3400,15,5,50,50,99% > 50 Tokens Per Second\*
+gpt-5.2-codex,latest_azure_openai_models,3400,15,5,50,50,99% > 50 Tokens Per Second\*
+gpt-5.1,latest_azure_openai_models,4750,15,5,50,50,99% > 50 Tokens Per Second\*
+gpt-5.1-codex,latest_azure_openai_models,4750,15,5,50,50,99% > 50 Tokens Per Second\*
+gpt-5,latest_azure_openai_models,4750,15,5,50,50,99% > 50 Tokens Per Second\*
+gpt-5-mini,latest_azure_openai_models,23750,15,5,25,25,99% > 80 Tokens Per Second\*
+gpt-4.1,latest_azure_openai_models,3000,15,5,50,50,99% > 80 Tokens Per Second\*
+gpt-4.1-mini,latest_azure_openai_models,14900,15,5,25,25,99% > 90 Tokens Per Second\*
+gpt-4.1-nano,latest_azure_openai_models,59400,15,5,25,25,99% > 100 Tokens Per Second\*
+o3,latest_azure_openai_models,3000,15,5,50,50,99% > 80 Tokens Per Second\*
+o4-mini,latest_azure_openai_models,5400,15,5,25,25,99% > 90 Tokens Per Second\*
+gpt-4o,previous_azure_openai_models,2500,15,5,50,50,99% > 25 Tokens Per Second\*
+gpt-4o-mini,previous_azure_openai_models,37000,15,5,25,25,99% > 33 Tokens Per Second\*
+o3-mini,previous_azure_openai_models,2500,15,5,25,25,99% > 66 Tokens Per Second\*
+o1,previous_azure_openai_models,230,15,5,25,50,99% > 25 Tokens Per Second\*
+Llama-3.3-70B-Instruct,direct_from_azure_models,8450,100,100,,,99% > 50 Tokens Per Second\*
+DeepSeek-R1,direct_from_azure_models,4000,100,100,,,99% > 50 Tokens Per Second\*
+DeepSeek-V3-0324,direct_from_azure_models,4000,100,100,,,99% > 50 Tokens Per Second\*
+DeepSeek-R1-0528,direct_from_azure_models,4000,100,100,,,99% > 50 Tokens Per Second\*
