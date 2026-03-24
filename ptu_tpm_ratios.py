@@ -50,16 +50,16 @@ FALLBACK_DATA = {
     "tables": {
         "latest_azure_openai_models": {
             "models": [
-                "gpt-5.3-codex", "gpt-5.2", "gpt-5.2-codex", "gpt-5.1",
-                "gpt-5.1-codex", "gpt-5", "gpt-5-mini", "gpt-4.1",
-                "gpt-4.1-mini", "gpt-4.1-nano", "o3", "o4-mini",
+                "gpt-5.4", "gpt-5.3-codex", "gpt-5.2", "gpt-5.2-codex",
+                "gpt-5.1", "gpt-5.1-codex", "gpt-5", "gpt-5-mini",
+                "gpt-4.1", "gpt-4.1-mini", "gpt-4.1-nano", "o3", "o4-mini",
             ],
             "data": {
-                "global_datazone_min_ptu":       [15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15],
-                "global_datazone_scale_increment":[5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5],
-                "regional_min_ptu":              [50, 50, 50, 50, 50, 50, 25, 50, 25, 25, 50, 25],
-                "regional_scale_increment":      [50, 50, 50, 50, 50, 50, 25, 50, 25, 25, 50, 25],
-                "input_tpm_per_ptu":             [3400, 3400, 3400, 4750, 4750, 4750, 23750, 3000, 14900, 59400, 3000, 5400],
+                "global_datazone_min_ptu":       [15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15],
+                "global_datazone_scale_increment":[5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5,  5],
+                "regional_min_ptu":              [50, 50, 50, 50, 50, 50, 50, 25, 50, 25, 25, 50, 25],
+                "regional_scale_increment":      [50, 50, 50, 50, 50, 50, 50, 25, 50, 25, 25, 50, 25],
+                "input_tpm_per_ptu":             [2400, 3400, 3400, 3400, 4750, 4750, 4750, 23750, 3000, 14900, 59400, 3000, 5400],
             },
         },
         "previous_azure_openai_models": {

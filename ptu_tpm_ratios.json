@@ -1,12 +1,21 @@
 {
   "metadata": {
-    "source": "live_github_docs",
-    "fetched_utc": "2026-03-24T22:28:11.648584+00:00",
+    "source": "embedded_fallback",
+    "fetched_utc": "2026-03-24T22:34:38.065043+00:00",
     "docs_url": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/provisioned-throughput-onboarding",
     "github_raw_url": "https://raw.githubusercontent.com/MicrosoftDocs/azure-ai-docs/main/articles/foundry/openai/how-to/provisioned-throughput-onboarding.md",
-    "model_count": 20
+    "model_count": 21
   },
   "models": [
+    {
+      "model": "gpt-5.4",
+      "category": "latest_azure_openai_models",
+      "input_tpm_per_ptu": 2400,
+      "global_datazone_min_ptu": 15,
+      "global_datazone_scale_increment": 5,
+      "regional_min_ptu": 50,
+      "regional_scale_increment": 50
+    },
     {
       "model": "gpt-5.3-codex",
       "category": "latest_azure_openai_models",
@@ -14,8 +23,7 @@
       "global_datazone_min_ptu": 15,
       "global_datazone_scale_increment": 5,
       "regional_min_ptu": 50,
-      "regional_scale_increment": 50,
-      "latency_target": "99% > 50 Tokens Per Second\\*"
+      "regional_scale_increment": 50
     },
     {
       "model": "gpt-5.2",
@@ -24,8 +32,7 @@
       "global_datazone_min_ptu": 15,
       "global_datazone_scale_increment": 5,
       "regional_min_ptu": 50,
-      "regional_scale_increment": 50,
-      "latency_target": "99% > 50 Tokens Per Second\\*"
+      "regional_scale_increment": 50
     },
     {
       "model": "gpt-5.2-codex",
@@ -34,8 +41,7 @@
       "global_datazone_min_ptu": 15,
       "global_datazone_scale_increment": 5,
       "regional_min_ptu": 50,
-      "regional_scale_increment": 50,
-      "latency_target": "99% > 50 Tokens Per Second\\*"
+      "regional_scale_increment": 50
     },
     {
       "model": "gpt-5.1",
@@ -44,8 +50,7 @@
       "global_datazone_min_ptu": 15,
       "global_datazone_scale_increment": 5,
       "regional_min_ptu": 50,
-      "regional_scale_increment": 50,
-      "latency_target": "99% > 50 Tokens Per Second\\*"
+      "regional_scale_increment": 50
     },
     {
       "model": "gpt-5.1-codex",
@@ -54,8 +59,7 @@
       "global_datazone_min_ptu": 15,
       "global_datazone_scale_increment": 5,
       "regional_min_ptu": 50,
-      "regional_scale_increment": 50,
-      "latency_target": "99% > 50 Tokens Per Second\\*"
+      "regional_scale_increment": 50
     },
     {
       "model": "gpt-5",
@@ -64,8 +68,7 @@
       "global_datazone_min_ptu": 15,
       "global_datazone_scale_increment": 5,
       "regional_min_ptu": 50,
-      "regional_scale_increment": 50,
-      "latency_target": "99% > 50 Tokens Per Second\\*"
+      "regional_scale_increment": 50
     },
     {
       "model": "gpt-5-mini",
@@ -74,8 +77,7 @@
       "global_datazone_min_ptu": 15,
       "global_datazone_scale_increment": 5,
       "regional_min_ptu": 25,
-      "regional_scale_increment": 25,
-      "latency_target": "99% > 80 Tokens Per Second\\*"
+      "regional_scale_increment": 25
     },
     {
       "model": "gpt-4.1",
@@ -84,8 +86,7 @@
       "global_datazone_min_ptu": 15,
       "global_datazone_scale_increment": 5,
       "regional_min_ptu": 50,
-      "regional_scale_increment": 50,
-      "latency_target": "99% > 80 Tokens Per Second\\*"
+      "regional_scale_increment": 50
     },
     {
       "model": "gpt-4.1-mini",
@@ -94,8 +95,7 @@
       "global_datazone_min_ptu": 15,
       "global_datazone_scale_increment": 5,
       "regional_min_ptu": 25,
-      "regional_scale_increment": 25,
-      "latency_target": "99% > 90 Tokens Per Second\\*"
+      "regional_scale_increment": 25
     },
     {
       "model": "gpt-4.1-nano",
@@ -104,8 +104,7 @@
       "global_datazone_min_ptu": 15,
       "global_datazone_scale_increment": 5,
       "regional_min_ptu": 25,
-      "regional_scale_increment": 25,
-      "latency_target": "99% > 100 Tokens Per Second\\*"
+      "regional_scale_increment": 25
     },
     {
       "model": "o3",
@@ -114,8 +113,7 @@
       "global_datazone_min_ptu": 15,
       "global_datazone_scale_increment": 5,
       "regional_min_ptu": 50,
-      "regional_scale_increment": 50,
-      "latency_target": "99% > 80 Tokens Per Second\\*"
+      "regional_scale_increment": 50
     },
     {
       "model": "o4-mini",
@@ -124,8 +122,7 @@
       "global_datazone_min_ptu": 15,
       "global_datazone_scale_increment": 5,
       "regional_min_ptu": 25,
-      "regional_scale_increment": 25,
-      "latency_target": "99% > 90 Tokens Per Second\\*"
+      "regional_scale_increment": 25
     },
     {
       "model": "gpt-4o",
@@ -134,8 +131,7 @@
       "global_datazone_min_ptu": 15,
       "global_datazone_scale_increment": 5,
       "regional_min_ptu": 50,
-      "regional_scale_increment": 50,
-      "latency_target": "99% > 25 Tokens Per Second\\*"
+      "regional_scale_increment": 50
     },
     {
       "model": "gpt-4o-mini",
@@ -144,8 +140,7 @@
       "global_datazone_min_ptu": 15,
       "global_datazone_scale_increment": 5,
       "regional_min_ptu": 25,
-      "regional_scale_increment": 25,
-      "latency_target": "99% > 33 Tokens Per Second\\*"
+      "regional_scale_increment": 25
     },
     {
       "model": "o3-mini",
@@ -154,8 +149,7 @@
       "global_datazone_min_ptu": 15,
       "global_datazone_scale_increment": 5,
       "regional_min_ptu": 25,
-      "regional_scale_increment": 25,
-      "latency_target": "99% > 66 Tokens Per Second\\*"
+      "regional_scale_increment": 25
     },
     {
       "model": "o1",
@@ -164,8 +158,7 @@
       "global_datazone_min_ptu": 15,
       "global_datazone_scale_increment": 5,
       "regional_min_ptu": 25,
-      "regional_scale_increment": 50,
-      "latency_target": "99% > 25 Tokens Per Second\\*"
+      "regional_scale_increment": 50
     },
     {
       "model": "Llama-3.3-70B-Instruct",
@@ -175,7 +168,7 @@
       "global_datazone_scale_increment": 100,
       "regional_min_ptu": null,
       "regional_scale_increment": null,
-      "latency_target": "99% > 50 Tokens Per Second\\*"
+      "note": "One output token counts as four input tokens towards utilization limit."
     },
     {
       "model": "DeepSeek-R1",
@@ -184,8 +177,7 @@
       "global_datazone_min_ptu": 100,
       "global_datazone_scale_increment": 100,
       "regional_min_ptu": null,
-      "regional_scale_increment": null,
-      "latency_target": "99% > 50 Tokens Per Second\\*"
+      "regional_scale_increment": null
     },
     {
       "model": "DeepSeek-V3-0324",
@@ -194,8 +186,7 @@
       "global_datazone_min_ptu": 100,
       "global_datazone_scale_increment": 100,
       "regional_min_ptu": null,
-      "regional_scale_increment": null,
-      "latency_target": "99% > 50 Tokens Per Second\\*"
+      "regional_scale_increment": null
     },
     {
       "model": "DeepSeek-R1-0528",
@@ -204,8 +195,7 @@
       "global_datazone_min_ptu": 100,
       "global_datazone_scale_increment": 100,
       "regional_min_ptu": null,
-      "regional_scale_increment": null,
-      "latency_target": "99% > 50 Tokens Per Second\\*"
+      "regional_scale_increment": null
     }
   ]
 }
